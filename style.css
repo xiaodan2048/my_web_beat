@@ -1,0 +1,128 @@
+/* ===== 基础样式 ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.7;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* ===== 头部 ===== */
+header {
+  text-align: center;
+  padding: 60px 20px 30px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+#greeting {
+  color: #777;
+  font-size: 1.1rem;
+}
+
+/* ===== 主体卡片 ===== */
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: #2b6cb0;
+}
+
+.card ul {
+  padding-left: 20px;
+}
+
+.card a {
+  color: #2b6cb0;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+/* ===== 底部 ===== */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  color: #999;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin-top: 12px;
+}
+
+#themeBtn {
+  background: #2b6cb0;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#themeBtn:hover {
+  background: #1e4e8c;
+  transform: scale(1.05);
+}
+
+/* ===== 夜间模式 ===== */
+body.dark {
+  background: #1e2229;
+  color: #e6e6e6;
+}
+
+body.dark header h1 {
+  color: #fff;
+}
+
+body.dark #greeting {
+  color: #aaa;
+}
+
+body.dark .card {
+  background: #2a2f3a;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+body.dark .card h2 {
+  color: #90cdf4;
+}
+
+body.dark .card a {
+  color: #90cdf4;
+}
+
+body.dark #themeBtn {
+  background: #4a5568;
+}
+
+body.dark #themeBtn:hover {
+  background: #2d3748;
+}
